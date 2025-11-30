@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: hsl(0, 0%, 95%);
+    font-size: 16px;
+    font-family: sans-serif;
+
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card-group {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+}
+
+.card {
+    padding: 30px;
+}
+
+img {
+    margin-bottom: 20px;
+}
+
+h2 {
+    text-transform: uppercase;
+    color: hsl(0, 0%, 95%);
+    margin-bottom: 15px;
+    font-size: xx-large;
+    font-family: 'Big Shoulders Display', sans-serif;
+}
+
+p {
+    color: hsl(0, 0%, 95%);
+    line-height: 1.5;
+    max-width: 250px;
+    margin-bottom: 25px;
+    font-family: 'Lexend Deca', sans-serif;
+}
+
+.btn {
+    background-color: hsl(0, 0%, 95%);
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 25px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+.sedans {
+    background-color: hsl(31, 77%, 52%);border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.suvs {
+    background-color: hsl(184, 100%, 22%);
+}
+
+.luxury {
+    background-color: hsl(179, 100%, 13%);
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.sedans-btn {
+    color: hsl(31, 77%, 52%);
+}
+
+.suvs-btn {
+    color: hsl(184, 100%, 22%);
+}
+
+.luxury-btn {
+    color: hsl(179, 100%, 13%);
+}
+
+.btn:hover {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+footer{
+    text-align: center;
+    font-size: 10px;
+    padding: 5px 0;
+}
+
+@media (min-width: 768px) {
+    .card-group {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .sedans-btn {
+        margin-top: 20px;
+    }
+
+    .suvs-btn {
+        margin-top: 20px;
+    }
+
+    .luxury-btn {
+        margin-top: 40px;
+    }
+
+    .sedans {
+        border-top-left-radius: 10px;
+        border-top-right-radius: 0px;
+        border-bottom-left-radius: 10px;
+    }
+
+    .luxury {
+        border-bottom-left-radius: 0px;
+        border-bottom-right-radius: 10px;
+        border-top-right-radius: 10px;
+    }
+
+    h2{
+        margin-bottom: 30px;
+    }
+
+    footer{
+        font-size: 13px;
+    }
+}
